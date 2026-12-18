@@ -1,0 +1,1 @@
+Add UTF-8 .txt or .jsonl files here. JSONL accepts text or instruction/output or prompt/completion fields. Use only data you have rights to use and remove personal information. sample.txt is only for testing the pipeline.
