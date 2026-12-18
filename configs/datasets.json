@@ -1,0 +1,31 @@
+{
+  "max_chars_per_language": 1500000,
+  "min_chars_per_document": 80,
+  "seed": 42,
+  "datasets": [
+    {
+      "language": "odia",
+      "repo_id": "hemendra7011/odia-text-dataset",
+      "split": "train",
+      "text_field": "text",
+      "license": "apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "language": "hindi",
+      "repo_id": "zicsx/mC4-hindi",
+      "split": "train",
+      "text_field": "text",
+      "license": "apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "language": "english",
+      "repo_id": "Kiy-K/pretraining-corpus",
+      "split": "train",
+      "text_field": "text",
+      "license": "apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0"
+    }
+  ]
+}
