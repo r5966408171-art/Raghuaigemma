@@ -1,3 +1,4 @@
 torch>=2.5.0
 tokenizers>=0.20.0,<1.0.0
 numpy>=1.26.0
+datasets>=3.0,<5.0
