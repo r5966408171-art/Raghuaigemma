@@ -37,3 +37,15 @@ python -m raghugpt.generate --checkpoint checkpoints/latest.pt --tokenizer artif
 
 ## Reality check
 The weights are randomly initialized. This is genuine from-scratch training, but a 10M model trained on a tiny sample will produce poor or meaningless text. A useful language model needs a much larger, diverse, licensed corpus and substantial compute. Four CPU cores are suitable for learning and smoke tests, not fast large-scale pretraining.
+
+## Multilingual dataset preparation
+
+The streaming pipeline samples capped text from the dataset repositories listed in `configs/datasets.json`. It does not download model weights and uses Hugging Face streaming to avoid intentionally downloading entire corpora.
+
+```bash
+pip install -r requirements.txt
+python scripts/download_dataset.py
+python scripts/clean_dataset.py
+```
+
+Inspect `data/clean/odia.txt`, `data/clean/hindi.txt`, and `data/clean/english.txt` before training. Keep source attribution and review each upstream dataset card and license. Dataset licenses are not legal advice; source material can carry additional terms.
