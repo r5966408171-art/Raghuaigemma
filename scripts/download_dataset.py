@@ -71,5 +71,5 @@ def main():
 
     print("Download sampling complete. Review data/raw attribution and source terms before training.")
 
-if __main__ == "__main__":
+if __name__ == "__main__":
     main()
